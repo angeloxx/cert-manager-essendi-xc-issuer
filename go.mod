@@ -1,6 +1,6 @@
 module github.com/angeloxx/cert-manager-essendi-xc-issuer
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/cert-manager/cert-manager v1.21.3
