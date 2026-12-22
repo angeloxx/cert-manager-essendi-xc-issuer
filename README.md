@@ -19,7 +19,7 @@ Current operator version was tested with the following versions of the dependenc
 
 | Component    | Tested versions |
 |--------------|-----------------|
-| Kubernetes   | 1.29 .. 1.35    |
+| Kubernetes   | 1.29 .. 1.36    |
 | cert-manager | 1.15 .. 1.20    |
 | essendi xc   | 1.26.2 - 2.2.3  |
 
